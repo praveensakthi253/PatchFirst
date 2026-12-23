@@ -1,0 +1,58 @@
+{
+  "job_id": "sample",
+  "status": "success",
+  "output": {
+    "image_name": "patchfirst-sample/web-app",
+    "image_tag": "1.0",
+    "success": false,
+    "outcome": "partial",
+    "results": [
+      {
+        "vuln_id": "CVE-1900-0001",
+        "success": true,
+        "vex_status": "affected",
+        "vex_justification": "SAMPLE: made-up AI explanation"
+      },
+      {
+        "vuln_id": "CVE-1900-0002",
+        "success": true,
+        "vex_status": "not_affected",
+        "vex_justification": "SAMPLE: made-up AI explanation"
+      },
+      {
+        "vuln_id": "CVE-1900-0003",
+        "success": true,
+        "vex_status": "affected",
+        "vex_justification": "SAMPLE: made-up AI explanation"
+      },
+      {
+        "vuln_id": "CVE-1900-0004",
+        "success": true,
+        "vex_status": "not_affected",
+        "vex_justification": "SAMPLE: made-up AI explanation"
+      },
+      {
+        "vuln_id": "CVE-1900-0005",
+        "success": false,
+        "error": "SAMPLE: made-up failure"
+      },
+      {
+        "vuln_id": "CVE-1900-0006",
+        "success": true,
+        "vex_status": "affected",
+        "vex_justification": "SAMPLE: made-up AI explanation"
+      },
+      {
+        "vuln_id": "CVE-1900-0007",
+        "success": true,
+        "vex_status": "not_affected",
+        "vex_justification": "SAMPLE: made-up AI explanation"
+      },
+      {
+        "vuln_id": "CVE-1900-0010",
+        "success": false,
+        "error": "SAMPLE: made-up failure"
+      }
+    ]
+  }
+}

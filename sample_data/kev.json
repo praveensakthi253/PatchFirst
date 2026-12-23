@@ -1,0 +1,14 @@
+{
+  "title": "SAMPLE: made-up list",
+  "vulnerabilities": [
+    {
+      "cveID": "CVE-1900-0001"
+    },
+    {
+      "cveID": "CVE-1900-0002"
+    },
+    {
+      "cveID": "CVE-1900-0010"
+    }
+  ]
+}

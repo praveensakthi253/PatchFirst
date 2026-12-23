@@ -1,0 +1,30 @@
+{
+  "vulns": [
+    {
+      "vuln_id": "CVE-1900-0001"
+    },
+    {
+      "vuln_id": "CVE-1900-0002"
+    },
+    {
+      "vuln_id": "CVE-1900-0003"
+    },
+    {
+      "vuln_id": "CVE-1900-0004"
+    },
+    {
+      "vuln_id": "CVE-1900-0005"
+    },
+    {
+      "vuln_id": "CVE-1900-0006"
+    },
+    {
+      "vuln_id": "CVE-1900-0007"
+    },
+    {
+      "vuln_id": "CVE-1900-0010"
+    }
+  ],
+  "image_name": "patchfirst-sample/web-app",
+  "image_tag": "1.0"
+}
